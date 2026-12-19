@@ -1,0 +1,18 @@
+{
+  "images": [
+    {
+      "id": "neurohub-0.4.0",
+      "kind": "neurohub",
+      "version": "0.4.0",
+      "chip": "esp32s3",
+      "file": "neurohub-esp32s3-0.4.0.bin",
+      "size": 3756032,
+      "sha256": "4719ce51cdfb8d154aae77c76c9f136a6d21749f75c951d2b4886704742e201f",
+      "date": "2026-12-17",
+      "notes": {
+        "en": "Kit 0.4.0: My app (user.py) with the neurosky module, AUTO rules, LED claims, INFO. MicroPython v1.29.0.",
+        "zh": "套件 0.4.0：我的程序（user.py）与 neurosky 模块、AUTO 规则、指示灯占用、INFO。MicroPython v1.29.0。"
+      }
+    }
+  ]
+}
